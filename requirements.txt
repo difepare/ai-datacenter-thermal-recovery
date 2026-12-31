@@ -1,0 +1,4 @@
+pandas
+CoolProp
+streamlit
+plotly
